@@ -2,9 +2,8 @@
 
 ### Full Stack Developer | Next.js • NestJS • React.js • Node.js • TypeScript
 
-I'm a Full Stack Developer based in Bengaluru, India, with **3 years of experience** building scalable, production-ready web applications. I design RESTful APIs, database schemas, role-based access control and fast frontends, and I ship production systems from development to cloud deployment.
+I'm a Full Stack Developer based in Bengaluru, India, with **3+ years of experience** building scalable, production-ready web applications. I design RESTful APIs, database schemas, role-based access control and fast frontends, and I ship production systems from development to cloud deployment.
 
-- 💼 Currently building the **Ifric** platform and **Digital Passport** product at **Mistura Software Technologies** with Next.js and NestJS.
 - 💻 Shipped web apps across HRMS, e-commerce, healthcare, logistics, finance and education.
 - ⚛️ Frontend: React.js, Next.js, TypeScript, Redux Toolkit and Tailwind CSS.
 - 🚀 Backend: Node.js, NestJS, Express.js, MongoDB, REST APIs and JWT auth.
